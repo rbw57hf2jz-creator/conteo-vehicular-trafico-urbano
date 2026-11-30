@@ -1,0 +1,8 @@
+# PyTorch con GPU NVIDIA se instala aparte (ver README):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+ultralytics>=8.3
+opencv-python>=4.8
+lap>=0.5
+pandas
+openpyxl
+jupyter

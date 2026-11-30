@@ -1,0 +1,5 @@
+﻿video,duracion_s,Auto,Moto,Bus,Camion,total Hacia la camara,total Alejandose,total,veh_por_min,% Fluido (Hacia la camara),% Moderado (Hacia la camara),% Congestionado (Hacia la camara),nivel predominante (Hacia la camara),% Fluido (Alejandose),% Moderado (Alejandose),% Congestionado (Alejandose),nivel predominante (Alejandose)
+09_00_am,120.8,274,0,3,6,140,143,283,140.6,100.0,0.0,0.0,Fluido,33.3,41.7,25.0,Moderado
+12_30_pm,120.6,296,0,0,4,124,176,300,149.3,0.0,83.3,16.7,Moderado,100.0,0.0,0.0,Fluido
+06_00_pm,120.6,258,0,5,5,135,133,268,133.4,50.0,50.0,0.0,Fluido,16.7,58.3,25.0,Moderado
+07_30_pm,120.7,224,0,0,2,87,139,226,112.3,0.0,50.0,50.0,Moderado,83.3,8.3,8.3,Fluido

@@ -1,0 +1,269 @@
+﻿tiempo_s,id,clase,sentido,calzada
+0.33,17,Auto,Alejandose,derecha
+0.53,11,Auto,Hacia la camara,izquierda
+0.6,13,Auto,Hacia la camara,izquierda
+0.67,3,Auto,Alejandose,derecha
+0.73,4,Auto,Alejandose,derecha
+0.8,16,Auto,Hacia la camara,izquierda
+2.6,26,Auto,Hacia la camara,izquierda
+2.67,19,Auto,Hacia la camara,izquierda
+3.2,25,Auto,Hacia la camara,izquierda
+4.21,31,Auto,Alejandose,derecha
+4.47,10,Auto,Alejandose,derecha
+4.87,55,Auto,Hacia la camara,izquierda
+5.34,46,Auto,Hacia la camara,izquierda
+5.61,57,Auto,Hacia la camara,izquierda
+5.61,56,Auto,Alejandose,derecha
+6.41,6,Auto,Alejandose,derecha
+7.01,80,Auto,Alejandose,derecha
+7.88,86,Auto,Hacia la camara,izquierda
+8.48,73,Auto,Hacia la camara,izquierda
+8.61,82,Auto,Hacia la camara,izquierda
+8.75,47,Auto,Alejandose,derecha
+8.81,103,Auto,Alejandose,derecha
+9.55,85,Auto,Hacia la camara,izquierda
+10.55,104,Auto,Hacia la camara,izquierda
+10.88,125,Auto,Alejandose,derecha
+11.48,127,Auto,Hacia la camara,izquierda
+11.75,5,Auto,Alejandose,derecha
+11.88,107,Auto,Hacia la camara,izquierda
+12.89,129,Auto,Hacia la camara,izquierda
+13.55,109,Auto,Alejandose,derecha
+13.89,146,Auto,Hacia la camara,izquierda
+14.02,151,Auto,Hacia la camara,izquierda
+15.49,154,Auto,Hacia la camara,izquierda
+15.69,9,Auto,Alejandose,derecha
+15.89,157,Auto,Hacia la camara,izquierda
+16.22,171,Auto,Hacia la camara,izquierda
+16.62,145,Auto,Alejandose,derecha
+18.23,201,Auto,Hacia la camara,izquierda
+18.89,2,Auto,Alejandose,derecha
+19.49,224,Auto,Alejandose,derecha
+19.76,204,Auto,Alejandose,derecha
+20.3,196,Auto,Hacia la camara,izquierda
+20.56,102,Auto,Alejandose,derecha
+20.7,233,Auto,Hacia la camara,izquierda
+21.03,225,Auto,Hacia la camara,izquierda
+22.3,226,Auto,Hacia la camara,izquierda
+22.5,257,Auto,Alejandose,derecha
+23.03,218,Bus,Alejandose,derecha
+23.3,237,Auto,Hacia la camara,izquierda
+23.5,213,Auto,Alejandose,derecha
+24.03,252,Auto,Hacia la camara,izquierda
+24.1,259,Auto,Alejandose,derecha
+24.7,255,Auto,Hacia la camara,izquierda
+25.3,276,Auto,Alejandose,derecha
+25.77,164,Auto,Alejandose,derecha
+25.97,294,Auto,Alejandose,derecha
+26.17,280,Auto,Hacia la camara,izquierda
+26.37,286,Auto,Alejandose,derecha
+27.04,266,Auto,Hacia la camara,izquierda
+28.04,263,Auto,Alejandose,derecha
+28.11,313,Auto,Alejandose,derecha
+28.37,307,Auto,Alejandose,derecha
+28.64,305,Auto,Hacia la camara,izquierda
+29.04,330,Auto,Hacia la camara,izquierda
+29.24,300,Auto,Hacia la camara,izquierda
+29.24,336,Camion,Hacia la camara,izquierda
+30.44,318,Auto,Hacia la camara,izquierda
+30.64,310,Auto,Alejandose,derecha
+30.64,316,Auto,Alejandose,derecha
+30.78,328,Auto,Hacia la camara,izquierda
+30.91,338,Auto,Alejandose,derecha
+31.05,332,Auto,Alejandose,derecha
+32.51,314,Camion,Hacia la camara,izquierda
+32.71,344,Auto,Alejandose,derecha
+32.78,335,Auto,Alejandose,derecha
+32.91,351,Auto,Hacia la camara,izquierda
+33.11,343,Auto,Hacia la camara,izquierda
+33.38,377,Auto,Alejandose,derecha
+34.32,375,Auto,Alejandose,derecha
+34.72,374,Auto,Hacia la camara,izquierda
+35.05,402,Auto,Alejandose,derecha
+35.38,376,Auto,Alejandose,derecha
+35.52,372,Auto,Hacia la camara,izquierda
+35.58,386,Auto,Hacia la camara,izquierda
+36.32,411,Auto,Hacia la camara,izquierda
+37.19,413,Auto,Hacia la camara,izquierda
+37.45,424,Auto,Alejandose,derecha
+37.45,435,Auto,Alejandose,derecha
+37.65,406,Auto,Alejandose,derecha
+37.92,428,Auto,Hacia la camara,izquierda
+38.26,422,Auto,Hacia la camara,izquierda
+38.99,426,Auto,Hacia la camara,izquierda
+39.26,431,Auto,Alejandose,derecha
+39.46,445,Auto,Hacia la camara,izquierda
+39.52,439,Auto,Alejandose,derecha
+40.46,440,Auto,Alejandose,derecha
+40.53,467,Camion,Alejandose,derecha
+41.26,482,Auto,Alejandose,derecha
+41.59,477,Auto,Hacia la camara,izquierda
+41.73,462,Auto,Hacia la camara,izquierda
+41.79,458,Auto,Hacia la camara,izquierda
+41.99,465,Auto,Alejandose,derecha
+42.6,478,Auto,Alejandose,derecha
+43.26,495,Auto,Hacia la camara,izquierda
+43.66,501,Auto,Alejandose,derecha
+43.8,463,Auto,Hacia la camara,izquierda
+44.6,508,Auto,Alejandose,derecha
+45.93,524,Auto,Hacia la camara,izquierda
+46.27,527,Auto,Alejandose,derecha
+46.4,505,Auto,Alejandose,derecha
+46.47,498,Auto,Hacia la camara,izquierda
+46.73,529,Auto,Alejandose,derecha
+47.54,506,Auto,Hacia la camara,izquierda
+47.74,525,Auto,Alejandose,derecha
+47.87,542,Auto,Hacia la camara,izquierda
+48.94,543,Auto,Hacia la camara,izquierda
+49.0,548,Auto,Alejandose,derecha
+49.67,568,Bus,Alejandose,derecha
+49.74,550,Auto,Alejandose,derecha
+49.87,556,Auto,Hacia la camara,izquierda
+50.67,583,Auto,Hacia la camara,izquierda
+52.14,574,Auto,Hacia la camara,izquierda
+52.14,578,Auto,Alejandose,derecha
+52.14,577,Auto,Hacia la camara,izquierda
+52.61,622,Auto,Hacia la camara,izquierda
+52.88,593,Auto,Alejandose,derecha
+53.34,604,Auto,Alejandose,derecha
+53.81,608,Auto,Hacia la camara,izquierda
+54.55,621,Auto,Hacia la camara,izquierda
+54.88,638,Auto,Hacia la camara,izquierda
+55.15,600,Auto,Alejandose,derecha
+55.41,633,Auto,Alejandose,derecha
+55.61,630,Auto,Alejandose,derecha
+57.22,628,Auto,Hacia la camara,izquierda
+57.22,643,Camion,Alejandose,derecha
+57.42,648,Auto,Hacia la camara,izquierda
+57.95,636,Auto,Alejandose,derecha
+59.09,654,Auto,Alejandose,derecha
+59.09,666,Auto,Hacia la camara,izquierda
+59.49,690,Auto,Hacia la camara,izquierda
+59.69,668,Auto,Alejandose,derecha
+60.62,700,Camion,Alejandose,derecha
+61.09,685,Auto,Hacia la camara,izquierda
+61.96,688,Auto,Hacia la camara,izquierda
+61.96,705,Auto,Hacia la camara,izquierda
+62.02,684,Auto,Alejandose,derecha
+62.76,707,Auto,Alejandose,derecha
+63.83,734,Auto,Hacia la camara,izquierda
+63.83,741,Auto,Alejandose,derecha
+63.96,723,Auto,Alejandose,derecha
+64.89,748,Auto,Hacia la camara,izquierda
+65.16,780,Auto,Hacia la camara,izquierda
+65.36,740,Auto,Alejandose,derecha
+65.83,769,Auto,Alejandose,derecha
+67.03,733,Auto,Alejandose,derecha
+67.5,816,Auto,Hacia la camara,izquierda
+67.97,726,Auto,Alejandose,derecha
+68.1,796,Auto,Hacia la camara,izquierda
+69.17,783,Auto,Hacia la camara,izquierda
+69.83,839,Auto,Hacia la camara,izquierda
+70.57,788,Auto,Alejandose,derecha
+70.64,787,Auto,Hacia la camara,izquierda
+70.77,791,Auto,Alejandose,derecha
+71.97,883,Auto,Hacia la camara,izquierda
+72.1,841,Auto,Hacia la camara,izquierda
+74.57,865,Auto,Hacia la camara,izquierda
+74.71,884,Auto,Hacia la camara,izquierda
+74.84,822,Auto,Alejandose,derecha
+75.38,893,Auto,Hacia la camara,izquierda
+77.51,919,Auto,Alejandose,derecha
+77.65,887,Auto,Hacia la camara,izquierda
+77.98,920,Auto,Hacia la camara,izquierda
+78.11,911,Auto,Hacia la camara,izquierda
+78.71,773,Auto,Alejandose,derecha
+79.32,940,Auto,Alejandose,derecha
+79.52,879,Auto,Alejandose,derecha
+80.32,924,Auto,Hacia la camara,izquierda
+80.65,930,Auto,Hacia la camara,izquierda
+81.18,944,Auto,Hacia la camara,izquierda
+81.59,900,Auto,Alejandose,derecha
+83.25,979,Auto,Hacia la camara,izquierda
+83.92,968,Auto,Hacia la camara,izquierda
+84.39,976,Auto,Hacia la camara,izquierda
+85.66,910,Auto,Alejandose,derecha
+85.79,1012,Auto,Hacia la camara,izquierda
+86.26,1001,Auto,Hacia la camara,izquierda
+87.99,1023,Auto,Alejandose,derecha
+88.06,1027,Auto,Hacia la camara,izquierda
+88.46,1016,Auto,Hacia la camara,izquierda
+88.93,954,Auto,Alejandose,derecha
+89.2,987,Auto,Hacia la camara,izquierda
+89.6,786,Auto,Alejandose,derecha
+89.8,1059,Auto,Alejandose,derecha
+91.13,806,Auto,Alejandose,derecha
+91.2,1060,Auto,Hacia la camara,izquierda
+91.4,1055,Auto,Hacia la camara,izquierda
+91.47,1020,Auto,Alejandose,derecha
+92.33,1032,Auto,Hacia la camara,izquierda
+92.6,824,Auto,Alejandose,derecha
+93.74,870,Auto,Alejandose,derecha
+94.2,1077,Auto,Alejandose,derecha
+94.4,1083,Auto,Hacia la camara,izquierda
+95.07,1117,Auto,Alejandose,derecha
+95.41,1073,Auto,Hacia la camara,izquierda
+95.47,1067,Auto,Hacia la camara,izquierda
+96.07,1122,Auto,Alejandose,derecha
+96.74,1116,Auto,Alejandose,derecha
+97.01,1139,Auto,Alejandose,derecha
+97.07,1092,Auto,Alejandose,derecha
+98.01,1126,Auto,Hacia la camara,izquierda
+98.68,1143,Auto,Alejandose,derecha
+98.74,1091,Auto,Hacia la camara,izquierda
+98.88,1124,Auto,Hacia la camara,izquierda
+99.41,1179,Auto,Alejandose,derecha
+100.21,1174,Auto,Alejandose,derecha
+100.41,1163,Auto,Alejandose,derecha
+100.48,1141,Auto,Alejandose,derecha
+101.08,1194,Bus,Alejandose,derecha
+101.21,1148,Auto,Hacia la camara,izquierda
+101.28,1169,Auto,Alejandose,derecha
+101.61,1152,Auto,Hacia la camara,izquierda
+101.95,1184,Auto,Hacia la camara,izquierda
+102.82,1183,Auto,Alejandose,derecha
+103.28,1224,Auto,Alejandose,derecha
+103.75,1181,Auto,Hacia la camara,izquierda
+103.82,1210,Auto,Alejandose,derecha
+104.15,1202,Auto,Alejandose,derecha
+104.48,1168,Auto,Hacia la camara,izquierda
+105.55,1268,Auto,Alejandose,derecha
+105.82,1200,Auto,Hacia la camara,izquierda
+106.09,1255,Auto,Alejandose,derecha
+106.15,1244,Auto,Alejandose,derecha
+106.15,1269,Auto,Alejandose,derecha
+106.42,1253,Auto,Hacia la camara,izquierda
+107.82,1260,Auto,Hacia la camara,izquierda
+108.09,1282,Auto,Alejandose,derecha
+108.16,1305,Bus,Alejandose,derecha
+108.69,1250,Auto,Hacia la camara,izquierda
+108.69,1313,Auto,Alejandose,derecha
+108.82,1266,Auto,Hacia la camara,izquierda
+109.96,1302,Auto,Alejandose,derecha
+110.03,1295,Auto,Hacia la camara,izquierda
+110.49,1341,Auto,Alejandose,derecha
+110.83,1328,Auto,Hacia la camara,izquierda
+110.89,1332,Auto,Alejandose,derecha
+111.76,1361,Auto,Hacia la camara,izquierda
+112.16,1367,Auto,Alejandose,derecha
+112.5,1366,Auto,Alejandose,derecha
+112.56,1356,Auto,Hacia la camara,izquierda
+112.9,1354,Auto,Hacia la camara,izquierda
+113.9,1369,Auto,Alejandose,derecha
+114.03,1346,Auto,Alejandose,derecha
+114.3,1386,Auto,Alejandose,derecha
+114.5,1340,Auto,Hacia la camara,izquierda
+114.57,1377,Auto,Hacia la camara,izquierda
+114.9,1382,Auto,Hacia la camara,izquierda
+115.3,1397,Auto,Alejandose,derecha
+116.77,1404,Auto,Hacia la camara,izquierda
+116.9,1422,Auto,Alejandose,derecha
+117.04,1394,Auto,Hacia la camara,izquierda
+117.1,1402,Auto,Alejandose,derecha
+117.24,1415,Auto,Hacia la camara,izquierda
+117.97,1374,Auto,Alejandose,derecha
+118.24,1429,Auto,Alejandose,derecha
+119.24,1439,Auto,Hacia la camara,izquierda
+119.57,1438,Auto,Hacia la camara,izquierda
+120.44,1427,Bus,Alejandose,derecha
+120.51,1428,Auto,Hacia la camara,izquierda

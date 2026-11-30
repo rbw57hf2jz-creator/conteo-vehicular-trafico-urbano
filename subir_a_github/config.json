@@ -1,0 +1,32 @@
+{
+  "modelo": "yolo11n.pt",
+  "confianza": 0.35,
+  "imgsz": 640,
+  "clases_coco": { "2": "Auto", "3": "Moto", "5": "Bus", "7": "Camion" },
+  "fps_procesamiento": 15,
+  "ancho_video_salida": 1280,
+
+  "nombres_sentido": {
+    "bajando": "Hacia la camara",
+    "subiendo": "Alejandose"
+  },
+  "nombres_calzada": {
+    "izquierda": "Hacia la camara",
+    "derecha": "Alejandose"
+  },
+
+  "trafico": {
+    "ventana_segundos": 10,
+    "zona_y_min": 0.45,
+    "velocidad_lenta": 0.45,
+    "velocidad_media": 0.95,
+    "min_vehiculos_congestion": 6
+  },
+
+  "videos": [
+    { "archivo": "../9_00 am.mov",  "nombre": "09_00_am", "linea": [[0.0, 0.62], [1.0, 0.62]], "x_separador": 0.49 },
+    { "archivo": "../12_30 pm.mov", "nombre": "12_30_pm", "linea": [[0.0, 0.62], [1.0, 0.62]], "x_separador": 0.49 },
+    { "archivo": "../6_00 pm.MOV",  "nombre": "06_00_pm", "linea": [[0.0, 0.62], [1.0, 0.62]], "x_separador": 0.50 },
+    { "archivo": "../7_30 pm.mov",  "nombre": "07_30_pm", "linea": [[0.0, 0.62], [1.0, 0.62]], "x_separador": 0.49 }
+  ]
+}
